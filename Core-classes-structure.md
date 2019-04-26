@@ -13,5 +13,12 @@ Here's the table for all the core classes:
 
 **Example:** If i want to implement my own PlayerController i need to extend the class RacingPlayerController and **not** the Unreal default one (eg PlayerController)
 
-# Specifying 
+# Telling the gamemode which classes to use
+In order to use your custom classes, the game mode class needs to know which classes to use.
+
+Open your gamemode class and click on class defaults, in the _Classes_ category you can now specify which classes to use.
+
+**NOTICE:** Not respecting the rule of the base classes above will result in an error.
+
+
 
