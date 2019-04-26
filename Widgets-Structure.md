@@ -1,4 +1,4 @@
-# Understanding core widgets used my MRF
+# Understanding core widgets used by MRF
 MRF needs a number of widgets to work properly. We highly suggest to use our implementation or taking inspiration from our work. You can find all the widgets in our example project.
 
 ## Necessary widgets required by MRF
