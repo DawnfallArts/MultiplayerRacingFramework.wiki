@@ -18,3 +18,6 @@ MRF needs a number of widgets to work properly. We highly suggest to use our imp
 # Telling MRF which widgets classes to use
 `RacingPlayerController` is responsible for all the widget handling.
 Navigate onto the `RacingPlayerController` class, select class defaults and onto the _Class_ category you will find all the targets.
+
+### Important Note
+We **highly recommend** taking a look at how our widgets are done before making yours. You can find them in the example project.
