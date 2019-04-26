@@ -1,8 +1,8 @@
 # Index
 ## What does MRF do?
 [0.1 MRF Purpose](https://github.com/DawnfallArts/MultiplayerRacingFramework/wiki/MRF-Purpose) <br>
-0.2 What should you do with MRF
-0.3 Requests and support
+[0.2 What should you do with MRF](https://github.com/DawnfallArts/MultiplayerRacingFramework/wiki/What-should-you-do-with-MRF) <br>
+[0.3 Requests and support](https://github.com/DawnfallArts/MultiplayerRacingFramework/wiki/Requests-and-support)
 ## Getting Started
 [1.0 Quick Start](https://github.com/DawnfallArts/MultiplayerRacingFramework/wiki/Quick-Start)
 ## Understanding the MRF structure
