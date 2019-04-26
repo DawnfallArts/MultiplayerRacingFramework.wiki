@@ -2,7 +2,7 @@
 ## The Pre-Master level
 The PreMaster level only purpose is for checks and one important thing: **Loading the master level with the listen flag**
 ### Loading the Master level with the ?Listen flag
-Just use the Open Level node and in the option parameter specify `?Listen`
+Just use the Open Level node and in the `options` parameter specify `?Listen`
 You can always check our pre-master example in the example project.
 ### Important Note
 Your game **must always start** (in or outside editor) the premaster as first level, without it the Master level will be loaded without the Listen flag, resulting in impossibility to connect to lobby.
