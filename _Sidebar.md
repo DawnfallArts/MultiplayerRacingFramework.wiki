@@ -4,4 +4,5 @@
 ## Working from scratch
 ### Understanding MRF structure
 1.1 Core classes <br>
-1.2 Level loading
+1.2 Widgets structure <br>
+1.3 Level loading
